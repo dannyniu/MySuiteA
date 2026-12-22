@@ -909,7 +909,7 @@ static void *HintBitUnpack(
         while( index < packed[omega+i] )
         {
             if( index > first )
-                if( packed[index-1] > packed[index] )
+                if( packed[index-1] >= packed[index] )
                     return NULL;
 
             h[i].r[packed[index]] = 1;
