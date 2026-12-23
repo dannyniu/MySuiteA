@@ -7,7 +7,7 @@ ProductName = lib${LibraryName}
 MajorVer = 0
 MinorVer = 4
 ProductVer = ${MajorVer}.${MinorVer}
-ProductRev = ${ProductVer}.0
+ProductRev = ${ProductVer}.1
 
 PkgConfigName = MySuiteA Dynamic Library
 PkgConfigDesc = The MySuiteA Cryptography Library.
